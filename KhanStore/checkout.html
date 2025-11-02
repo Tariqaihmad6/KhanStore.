@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Checkout — Khan Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Khan Store</a></h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+      <label>Name</label><br>
+      <input name="name" required><br>
+      <label>Email</label><br>
+      <input name="email" type="email" required><br>
+      <label>Address</label><br>
+      <textarea name="address" required></textarea><br><br>
+      <button class="btn" type="submit">Place Order</button>
+    </form>
+  </main>
+
+  <script src="js/checkout.js"></script>
+</body>
+</html>
